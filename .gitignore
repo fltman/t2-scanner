@@ -1,0 +1,17 @@
+node_modules/
+certs/
+vault/
+.obsidian/
+.DS_Store
+.env
+web/public/test/
+build/
+app/Library/
+app/Temp/
+app/Logs/
+app/UserSettings/
+app/obj/
+app/*.csproj
+app/*.sln
+app/Assets/T2/Resources/t2_secrets.json*
+recordings/

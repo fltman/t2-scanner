@@ -1,0 +1,25 @@
+:root {
+  --bg: #120000;
+  --fg: #ffe9e4;
+  --red: #ff2a1a;
+  --dim: #b85a50;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); }
+body { font: 16px/1.5 "Helvetica Neue", Helvetica, Arial, Roboto, sans-serif; }
+#landing { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: clamp(26px, 6vw, 44px); letter-spacing: 0.06em; margin: 0 0 4px; color: #fff; text-shadow: 0 0 12px rgba(255, 60, 40, 0.8); }
+h2 { font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); margin: 24px 0 6px; }
+.sub { color: var(--dim); margin: 0 0 24px; }
+button { font: inherit; font-weight: 700; letter-spacing: 0.05em; color: #fff; background: #3a0603; border: 2px solid var(--red); padding: 12px 18px; border-radius: 4px; cursor: pointer; }
+button.big { font-size: 20px; padding: 18px 24px; width: 100%; }
+button:disabled { opacity: 0.35; cursor: default; }
+button:not(:disabled):hover { background: #5a0a05; }
+.row { display: flex; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+.row .big { flex: 1 1 260px; width: auto; }
+#preview { width: 100%; max-height: 240px; object-fit: contain; background: #000; margin-top: 12px; filter: grayscale(1) sepia(1) saturate(6) hue-rotate(-50deg); }
+#status { color: var(--dim); min-height: 1.5em; }
+.help ul { padding-left: 20px; margin: 0; }
+.help li { margin: 4px 0; }
+#screen { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; cursor: crosshair; background: #000; }
+#gl { position: fixed; inset: 0; pointer-events: none; }

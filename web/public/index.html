@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T2 Scanner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="landing">
+    <h1>CYBERNETIC SCAN SYSTEM</h1>
+    <p class="sub">Mixed reality-HUD för Quest 3 · bildanalys via OpenRouter · ljud via ElevenLabs</p>
+
+    <button id="activate" class="big">1 · Aktivera kamera och ljud</button>
+    <video id="preview" muted playsinline autoplay hidden></video>
+    <p id="status">Webbläsaren frågar om kameratillstånd. På Quest: tillåt kameran.</p>
+
+    <div class="row">
+      <button id="arBtn" class="big" disabled>2 · Gå in i AR</button>
+      <button id="screenBtn" disabled>Skärmläge</button>
+    </div>
+
+    <section class="help">
+      <h2>Kontroller i headsetet</h2>
+      <ul>
+        <li><b>Avtryckare</b> eller <b>nyp</b> med handen: skanna det du tittar på</li>
+        <li><b>A / X</b>: växla synläge (röd slöja ⇄ direkt kamerabild i rött)</li>
+        <li><b>B / Y</b>: autoskanning var sjätte sekund</li>
+        <li><b>Grepp + styrspak</b>: kalibrera. Höger spak upp/ned = kamerans synfält, vänster/höger = röd ton. Vänster spak = förskjut bilden. Sparas per headset.</li>
+      </ul>
+      <h2>Skärmläge</h2>
+      <p>Klick eller mellanslag skannar, <b>A</b> växlar autoskanning, Esc avslutar.</p>
+    </section>
+    <p id="model" class="sub"></p>
+  </main>
+  <canvas id="screen" hidden></canvas>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
